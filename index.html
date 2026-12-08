@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7f8">
+  <title>Hover Dropdown Animation UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-heading">
+    <h1>HOVER DROPDOWN ANIMATION<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo-section basic-section">
+    <h2>BASIC HOVER DROPDOWN</h2>
+    <div class="dropdown basic-dropdown" data-dropdown>
+      <button class="basic-trigger dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+        <svg class="stack-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.7-9 4.7-9-4.7L12 3Zm-9 8.7 9 4.7 9-4.7M3 16.1l9 4.8 9-4.8"/></svg>
+        <span>My Workspace</span>
+        <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="basic-menu dropdown-menu">
+        <button type="button" class="basic-menu-item" data-action="Dashboard">Dashboard</button>
+        <button type="button" class="basic-menu-item" data-action="My Projects">My Projects</button>
+        <button type="button" class="basic-menu-item" data-action="Settings">Settings</button>
+        <button type="button" class="basic-menu-item" data-action="Logout">Logout</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="inspiration">FOLLOW FOR MORE UI INSPIRATION</div>
+
+  <section class="demo-section premium-section">
+    <h2>PREMIUM HOVER DROPDOWN</h2>
+    <div class="dropdown premium-dropdown" data-dropdown>
+      <button class="premium-trigger dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+        <span class="workspace-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m12 3 9 4.7-9 4.7-9-4.7L12 3Zm-9 8.7 9 4.7 9-4.7M3 16.1l9 4.8 9-4.8"/></svg>
+        </span>
+        <span class="workspace-copy"><strong>My Workspace</strong><small>Manage your space</small></span>
+        <span class="premium-chevron"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+
+      <div class="premium-menu dropdown-menu">
+        <button type="button" class="premium-menu-item" data-action="Dashboard">
+          <span class="menu-icon dashboard-icon"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1V10Z"/></svg></span>
+          <span class="menu-copy"><strong>Dashboard</strong><small>Your overview</small></span>
+          <span class="menu-arrow">→</span>
+        </button>
+        <button type="button" class="premium-menu-item" data-action="My Projects">
+          <span class="menu-icon projects-icon"><svg viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/><path d="M3 9h18"/></svg></span>
+          <span class="menu-copy"><strong>My Projects</strong><small>Manage your work</small></span>
+          <span class="menu-arrow">→</span>
+        </button>
+        <button type="button" class="premium-menu-item" data-action="Settings">
+          <span class="menu-icon settings-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></span>
+          <span class="menu-copy"><strong>Settings</strong><small>Customize preferences</small></span>
+          <span class="menu-arrow">→</span>
+        </button>
+        <div class="menu-divider"></div>
+        <button type="button" class="premium-menu-item logout-item" data-action="Logout">
+          <span class="menu-icon logout-icon"><svg viewBox="0 0 24 24"><path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M16 16l5-4-5-4M21 12H9"/></svg></span>
+          <span class="menu-copy"><strong>Logout</strong></span>
+          <span class="menu-arrow">→</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <p class="selection-status" role="status" aria-live="polite">Hover over or click a workspace button to open its menu.</p>
+
+  <section class="code-preview" aria-label="Code examples">
+    <article class="code-window">
+      <div class="code-title"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="dropdown premium-dropdown"&gt;
+  &lt;button class="premium-trigger"
+    aria-expanded="false"&gt;
+    &lt;span class="workspace-mark"&gt;...&lt;/span&gt;
+    &lt;span class="workspace-copy"&gt;
+      &lt;strong&gt;My Workspace&lt;/strong&gt;
+      &lt;small&gt;Manage your space&lt;/small&gt;
+    &lt;/span&gt;
+  &lt;/button&gt;
+  &lt;div class="premium-menu"&gt;
+    &lt;button class="premium-menu-item"&gt;
+      &lt;strong&gt;Dashboard&lt;/strong&gt;
+      &lt;small&gt;Your overview&lt;/small&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </article>
+    <article class="code-window">
+      <div class="code-title"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px) scale(.98);
+  transition: opacity .25s ease,
+    transform .3s ease, visibility .3s;
+}
+.premium-dropdown.open .premium-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+.premium-menu-item:hover {
+  background: #f0faf6;
+  transform: translateX(3px);
+}</code></pre>
+    </article>
+    <article class="code-window js-window">
+      <div class="code-title"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>dropdown.addEventListener("mouseenter", () =&gt; {
+  dropdown.classList.add("open");
+  trigger.setAttribute("aria-expanded", "true");
+});
+dropdown.addEventListener("mouseleave", () =&gt; {
+  dropdown.classList.remove("open");
+  trigger.setAttribute("aria-expanded", "false");
+});</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
